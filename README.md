@@ -20,7 +20,7 @@ A beginner-friendly Python project demonstrating proper repository setup, virtua
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/first-clean-repository.git
+git clone https://github.com/keipei25/first-clean-repository.git
 cd first-clean-repository
 ```
 
